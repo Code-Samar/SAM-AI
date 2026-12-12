@@ -1,0 +1,24 @@
+.illo { display: block; width: 100%; height: auto; overflow: visible; }
+.illo .il-float { animation: il-float 6s ease-in-out infinite; transform-box: fill-box; }
+.illo .il-float.d2 { animation-delay: -2s; } .illo .il-float.d3 { animation-delay: -4s; }
+@keyframes il-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+.illo .il-sway { transform-box: fill-box; transform-origin: 50% 100%; animation: il-sway 5s ease-in-out infinite; }
+@keyframes il-sway { 0%, 100% { rotate: -3deg; } 50% { rotate: 3deg; } }
+.illo .il-blink { transform-box: fill-box; transform-origin: center; animation: il-blink 5s infinite; }
+@keyframes il-blink { 0%, 94%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+.illo .il-head { transform-box: fill-box; transform-origin: 50% 90%; animation: il-tilt 6s ease-in-out infinite; }
+@keyframes il-tilt { 0%, 100% { rotate: 0deg; } 50% { rotate: -4deg; } }
+.illo .il-wave { transform-box: fill-box; transform-origin: 0% 0%; animation: il-wave 3s ease-in-out infinite; }
+@keyframes il-wave { 0%, 60%, 100% { rotate: 0deg; } 70% { rotate: -6deg; } 80% { rotate: 3deg; } 90% { rotate: -4deg; } }
+.illo .il-pulse { transform-box: fill-box; transform-origin: center; animation: il-pulse 1.8s ease-in-out infinite; }
+@keyframes il-pulse { 50% { transform: scale(1.35); opacity: .6; } }
+.illo .il-line { transform-box: fill-box; transform-origin: left; animation: il-line 4s ease-in-out infinite; }
+@keyframes il-line { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(.7); } }
+.illo .il-tick { stroke-dasharray: 40; stroke-dashoffset: 40; animation: il-draw .7s .6s ease forwards; }
+@keyframes il-draw { to { stroke-dashoffset: 0; } }
+.illo .il-spin-arc { transform-box: view-box; transform-origin: 452px 208px; animation: il-spin 4s linear infinite; }
+@keyframes il-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .illo * { animation: none !important; }
+  .illo .il-tick { stroke-dashoffset: 0; }
+}
